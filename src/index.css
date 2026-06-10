@@ -1,0 +1,231 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Material UI - Text Selection Fix */
+.MuiTypography-root {
+    user-select: none !important;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    cursor: default !important;
+}
+
+/* MUI Buttons */
+.MuiButton-root,
+.MuiButtonBase-root,
+.MuiIconButton-root,
+.MuiFab-root {
+    user-select: none !important;
+    -webkit-user-select: none !important;
+    cursor: pointer !important;
+}
+
+/* MUI Navigation */
+.MuiListItemButton-root,
+.MuiMenuItem-root,
+.MuiTab-root,
+.MuiBottomNavigationAction-root {
+    user-select: none !important;
+    -webkit-user-select: none !important;
+    cursor: pointer !important;
+}
+
+/* MUI Cards & Papers */
+.MuiCard-root,
+.MuiPaper-root,
+.MuiAccordion-root,
+.MuiAlert-root {
+    user-select: none !important;
+    -webkit-user-select: none !important;
+}
+
+/* MUI Chips & Badges */
+.MuiChip-root,
+.MuiBadge-root,
+.MuiAvatar-root {
+    user-select: none !important;
+    -webkit-user-select: none !important;
+}
+
+/* MUI Headers & Toolbars */
+.MuiAppBar-root,
+.MuiToolbar-root,
+.MuiDrawer-root {
+    user-select: none !important;
+    -webkit-user-select: none !important;
+}
+
+/* MUI Form Labels (non-input) */
+.MuiFormLabel-root,
+.MuiInputLabel-root,
+.MuiFormHelperText-root {
+    user-select: none !important;
+    -webkit-user-select: none !important;
+    cursor: default !important;
+}
+
+/* Allow selection for input fields */
+.MuiInputBase-input,
+.MuiOutlinedInput-input,
+.MuiFilledInput-input,
+.MuiInput-input,
+.MuiTextarea-root {
+    user-select: auto !important;
+    -webkit-user-select: auto !important;
+    cursor: text !important;
+}
+
+/* MUI Data Display */
+.MuiTableHead-root,
+.MuiTableRow-root,
+.MuiTableCell-root {
+    user-select: none !important;
+    -webkit-user-select: none !important;
+}
+
+/* MUI Progress & Loading */
+.MuiCircularProgress-root,
+.MuiLinearProgress-root,
+.MuiSkeleton-root {
+    user-select: none !important;
+    -webkit-user-select: none !important;
+}
+
+/* iOS optimizations */
+@supports (-webkit-touch-callout: none) {
+    .MuiInputBase-input,
+    .MuiOutlinedInput-input,
+    .MuiFilledInput-input {
+        font-size: 16px !important;
+    }
+
+    body {
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+/* Prevent pull-to-refresh on iOS */
+html {
+    overscroll-behavior-y: none;
+}
+
+/* For iOS notched devices */
+.safe-area-top {
+    padding-top: env(safe-area-inset-top);
+}
+
+.safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* iPad Pro specific optimizations */
+@media screen and (min-width: 1024px) and (max-width: 1366px) and (-webkit-min-device-pixel-ratio: 1.5) {
+    /* iPad Pro 11" and 12.9" specific styles */
+    body {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    /* Optimize touch targets for iPad Pro */
+    .MuiButton-root {
+        min-height: 44px !important;
+        padding: 12px 24px !important;
+        font-size: 16px !important;
+    }
+
+    .MuiIconButton-root {
+        padding: 12px !important;
+        min-width: 44px !important;
+        min-height: 44px !important;
+    }
+
+    .MuiListItemButton-root {
+        min-height: 56px !important;
+        padding: 12px 16px !important;
+    }
+
+    /* Optimize input fields for iPad Pro */
+    .MuiInputBase-input {
+        padding: 14px 16px !important;
+        font-size: 16px !important;
+    }
+
+    .MuiTextField-root .MuiInputBase-input {
+        padding: 16px 14px !important;
+    }
+}
+
+/* iPad Pro Portrait (768px - 1024px) */
+@media screen and (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
+    .MuiContainer-root {
+        max-width: 100% !important;
+        padding-left: 24px !important;
+        padding-right: 24px !important;
+    }
+
+    /* Optimize grid spacing for iPad Pro portrait */
+    .MuiGrid-container {
+        margin: -16px !important;
+    }
+
+    .MuiGrid-item {
+        padding: 16px !important;
+    }
+}
+
+/* iPad Pro Landscape (1024px - 1366px) */
+@media screen and (min-width: 1024px) and (max-width: 1366px) and (orientation: landscape) {
+    .MuiContainer-root {
+        max-width: 1200px !important;
+        margin: 0 auto !important;
+        padding-left: 32px !important;
+        padding-right: 32px !important;
+    }
+
+    /* Optimize sidebar for iPad Pro landscape */
+    /* .MuiDrawer-paper {
+        width: 260px !important;
+    } */
+
+    /* Better spacing for landscape mode */
+    /* .MuiGrid-container {
+        margin: -20px !important;
+    }
+
+    .MuiGrid-item {
+        padding: 20px !important;
+    } */
+}
+
+.MuiListItemButton-root.Mui-selected {
+    background-color: rgba(0, 0, 0, 0.06) !important;
+}
+.css-15r83f5 {
+    text-align: center;
+    margin-top: 0.75rem !important;
+}
+.css-c1rano-MuiList-root {
+    padding-top: 0 !important;
+}
+.css-1o8s432-MuiPaper-root {
+  box-shadow: none!important;
+  padding: 0px!important;
+}
